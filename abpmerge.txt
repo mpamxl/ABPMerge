@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-11-27 17:43:40
-! Total count: 26588
+! Version: 2026-11-28 16:29:07
+! Total count: 26602
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -8871,6 +8871,8 @@ motobuy.com.tw##.AD1
 motobuy.com.tw##.adbig
 motobuy.com.tw##.other
 motocity.com.tw###rotator
+mousetester.cn##.promos
+mousetester.cn##.sb
 moxing.net##.pic_txt_list
 moxing.net##a[marked][href*=".taobao.com"]
 mp4ba.la##.hd + table
@@ -12866,6 +12868,7 @@ zzzyk.com###Tinfo
 ||6park.com/img/*0.gif
 ||6park.com/parks/$script
 ||6park.com^$subdocument,badfilter
+||6pmdcigfjy.com^
 ||6px1vsaq0h.com^
 ||6q77vsjez1.com^
 ||6qcvth5fb.com^
@@ -13002,6 +13005,7 @@ zzzyk.com###Tinfo
 ||7s7bvoungt.com^
 ||7s8z7w24u.com^
 ||7scs.com/Public/img/list-
+||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
@@ -14181,6 +14185,7 @@ zzzyk.com###Tinfo
 ||avspda.xyz^$3p
 ||awcecrod.com^
 ||awdc6.com^
+||awej1m7rwu.com^
 ||awifi.cn^$3p
 ||awiudbyqbpo.com^
 ||awp8r0f7q.com^
@@ -14635,6 +14640,7 @@ zzzyk.com###Tinfo
 ||bikemanw.com^
 ||biketo.com/d/file/p/
 ||bilibilijj.com/image/right_bottom.gif
+||bimbutzhlm.icu^
 ||bimiacg*.net/template/JOELEO/asset/js/jquery.leeleo.js
 ||bimiacg4.net/template/JOELEO/asset/js/jquery.common.js
 ||binaqathh.com^
@@ -15709,6 +15715,7 @@ zzzyk.com###Tinfo
 ||cyu6bl939o.com^
 ||cz16vlh0la.com^
 ||czeqjvr.com^
+||czeudfxm.com^
 ||czghjt.com^
 ||czt4gnz57.com^
 ||cztv.com/201506/02/124d35111e8f180c96f99acbcbdf5de6.jpg
@@ -16648,6 +16655,7 @@ zzzyk.com###Tinfo
 ||eoyqzzk.cn^
 ||epaes.com.cn^
 ||epalepnn55.com^
+||epfbzwz7ni.com^
 ||ephothuwi.com^
 ||epoid.xyz^
 ||epoun.top^
@@ -21866,6 +21874,7 @@ zzzyk.com###Tinfo
 ||prndgif.com^
 ||pro.cn^$3p
 ||pro.iweihai.cn^
+||probability31.com^
 ||probing34.com^
 ||procdn.asia^
 ||proceedings33.top^
@@ -22026,6 +22035,7 @@ zzzyk.com###Tinfo
 ||qayqa.com:6868/jquery/
 ||qbhmz3.com^
 ||qbhsocu.com^
+||qbicp2n4d4.com^
 ||qbtd.xyz^
 ||qbxxi23a2.com^
 ||qbyngdjq8g.com^
@@ -22139,6 +22149,7 @@ zzzyk.com###Tinfo
 ||qixingquan.com/partner/
 ||qixingquan.com/qxq-images/dawangka.png
 ||qixingquan.com/qxq-images/js/qxq_t.js
+||qixw9yf7wy.com^
 ||qiydigatu.com^
 ||qiyeb.iaskbus.com^
 ||qiyegongqiu1.qiyegongqiu.com^
@@ -22828,6 +22839,7 @@ zzzyk.com###Tinfo
 ||sbo8.com/static/theme/js/bottom.
 ||sbpb1.chuiyue.com^
 ||sbpb1.qulishi.com^
+||sbvpsl7wxa.com^
 ||sc-gov-cn.website^
 ||sc126.com^
 ||scannapp.xyz^
@@ -22884,6 +22896,7 @@ zzzyk.com###Tinfo
 ||sdo.com/static/image/mkads/
 ||sdqoi2d.com^
 ||sdtsad.com^
+||sdveio8xk2.com^
 ||sdvfvgj.cn^
 ||sdvsv.com^
 ||sdzbcg.com/images/sdfhyl
@@ -25172,6 +25185,7 @@ zzzyk.com###Tinfo
 ||www5.oss-cn-hangzhou.aliyuncs.com^
 ||wwwcdn.kimiss.net/btn/
 ||wwxufo.com^
+||wwyheoyifctigp.com^
 ||wwyoqaf3g.com^
 ||wwzw.cc/img/
 ||wx.sina.com.cn/iframe/pdps/
