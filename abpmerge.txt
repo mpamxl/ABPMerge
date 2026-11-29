@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-11-28 16:29:07
-! Total count: 26602
+! Version: 2026-11-29 16:37:16
+! Total count: 26613
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -10494,6 +10494,7 @@ tieba.baidu.com##.activity_head
 tieba.baidu.com##.special_conf_skin .wrap1:style(background: none !important;)
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.top_toutu_admarks
+tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##.ylh-ad-container
 tieba.baidu.com##.ylh-ad-wrap
 tieba.baidu.com##DIV[id^='aside-ad']
@@ -11934,6 +11935,7 @@ zzzyk.com###Tinfo
 ||1adi9wenq.com^
 ||1bdy5sl4fc.com^
 ||1biqug.com/js/ajax.js
+||1boicxhlf.com^
 ||1bsb5sic0.com^
 ||1buu1.penyouw.com^
 ||1chtx8re2.com^
@@ -12446,6 +12448,7 @@ zzzyk.com###Tinfo
 ||4e0jpheoi1.com^
 ||4etsr.xyz^
 ||4eyn3s9wj.com^
+||4f1z98lfk.com^
 ||4f8g9foqwy.com^
 ||4fd0jlybx.com^
 ||4gamers.com.tw/ads-
@@ -12983,6 +12986,7 @@ zzzyk.com###Tinfo
 ||7kjiiu.cn^
 ||7klc3u75r.com^
 ||7kqn7qz4g4.com^
+||7kyqz7yew.com^
 ||7lavkpncj.com^
 ||7li0ohd.com^
 ||7magjd84rd.com^
@@ -13211,6 +13215,7 @@ zzzyk.com###Tinfo
 ||9527yy.com/js/data2.js
 ||9553.com/otherhtml/
 ||95590.org/v1.
+||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
 ||9613gwqee.com^
@@ -13453,6 +13458,7 @@ zzzyk.com###Tinfo
 ||a8wqu3fbmk.com^
 ||a962m.xyz^
 ||a9able.com^
+||a9i8pbrx1.com^
 ||aa.gushiwen.org^
 ||aa.xiangxiangmf.com^
 ||aa2hzrmu9.com^
@@ -20030,6 +20036,7 @@ zzzyk.com###Tinfo
 ||ll.ibiqiuge.com/m.js
 ||ll4d0puaa2.com^
 ||llaxl.com^
+||llc9tfy4r.com^
 ||lle6t62id.com^
 ||llksja.com^
 ||lllencim.com^
@@ -20654,6 +20661,7 @@ zzzyk.com###Tinfo
 ||mm111.net/api.php?mod=ad&
 ||mm28j.com^
 ||mm387.com/images/*.gif
+||mmawgksv3.com^
 ||mmcegkfrue.xyz^
 ||mmead.xyz^
 ||mmevt.icu^
@@ -21521,6 +21529,7 @@ zzzyk.com###Tinfo
 ||p78vz5tcho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
+||p8v8ww8rs.com^
 ||p99c3kwxg.com^
 ||pa4u6c6lqv.com^
 ||pagead2.googleadservices.com^
@@ -21645,6 +21654,7 @@ zzzyk.com###Tinfo
 ||perlmaven.com/img/*0x2
 ||perlmaven.com/img/sticker-you.jpg
 ||permissible67.com^
+||permutation63.com^
 ||pexels.com^*/sponsored_
 ||pexnjio.cn^
 ||pfac2u4n5.com^
@@ -23711,6 +23721,7 @@ zzzyk.com###Tinfo
 ||tiantianzhibo.com/js/banner.js
 ||tiantianzhibo.com/sda/$image
 ||tianyuewangluo.top^
+||tibjwishrj.icu^
 ||tiexing.com^$3p
 ||tiexue.net/domain-policy/
 ||tiexue.net/zgg/
