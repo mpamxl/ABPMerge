@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-11-29 16:37:16
-! Total count: 26613
+! Version: 2026-11-30 20:38:32
+! Total count: 26626
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -4673,6 +4673,7 @@ am730.com.hk##.adbox
 am730.com.hk##.newslist-row > li.newslist-item:has(> div.adbox)
 amanmi.com##.leaderboardcontainer
 amazon.cn##.s-result-item:has(> .s-item-container > h5 .s-sponsored-info-icon)
+amj30.com##.amj-ad-slot
 amz123.com##.two-activity-style
 android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.tw,epinv.com,ff14angler.com,fxpan.com,haoweichi.com,logi.im,lspdfrcn.com,moa.tw,moe48.com,numberempire.com,playok.com,reh.tw,shenfendaquan.com,vaptcha.com#@#ins.adsbygoogle[data-ad-slot]
 androiddevtools.cn###auto-scroll-ad-box
@@ -12639,6 +12640,7 @@ zzzyk.com###Tinfo
 ||58file.com/down/xyk.
 ||58jingxuan.top/115
 ||58jingxuan.top/dhbioperhbvoprwm
+||58nr3b795t.com^
 ||58tg.com^$3p
 ||591520.xyz^
 ||591hx.com/images/0000.jpg
@@ -15846,6 +15848,8 @@ zzzyk.com###Tinfo
 ||daiwofei2019.top^
 ||dajiazhao.com/login/reg.js
 ||dakawm.cc^
+||dalao.net/ggcj/ads.
+||dalao.net/lunbo/lbgj.
 ||daliantong.com.cn^
 ||daliantong.com.cn^$3p
 ||dalipan.com/api/taobao
@@ -15922,6 +15926,7 @@ zzzyk.com###Tinfo
 ||ddgjjj.com^
 ||ddgjjj.com^$3p
 ||ddhwxwi6h.com^
+||ddjzis.cn/sdk.min.js$3p
 ||ddpoupmu.icu^
 ||ddshu.net/a_d_code/
 ||ddush.xyz^
@@ -16443,6 +16448,7 @@ zzzyk.com###Tinfo
 ||e81j0an3d.com^
 ||e90m7tos2.com^
 ||e9377f.com^$redirect=noop-0.1s.mp3,domain=eastday.com,media
+||e9569c4ylc.com^
 ||e9zrvermi.com^
 ||eabids.com^
 ||ead2qybt9e.com^
@@ -18054,6 +18060,7 @@ zzzyk.com###Tinfo
 ||hh.jiankang.com^
 ||hh010.com/static/image/fff/
 ||hh0212.cc^
+||hh0vv1yh7i.com^
 ||hh6820123.com^
 ||hh9uv6tq.com^
 ||hhba0*kdh.com^$script,3p,xhr
@@ -18710,6 +18717,7 @@ zzzyk.com###Tinfo
 ||inhe.*/Uploadfiles/adpublish
 ||inhe.net/Uploadfiles/inhegg2016/
 ||ininav.com/sites/default/files/js/js
+||injsbwqug6.com^
 ||inkuae.com^
 ||inlishui.com/index.php?m=poster&
 ||innveu2ji6.com^
@@ -21401,6 +21409,7 @@ zzzyk.com###Tinfo
 ||opendsp.vip^
 ||openrcv.baidu.com^
 ||operation67.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -22398,6 +22407,7 @@ zzzyk.com###Tinfo
 ||r30vhf31sv.com^
 ||r36ku.site^
 ||r3nvrr4uzh.com^
+||r3qyp7j9t4.com^
 ||r3sub.com/images/aaa^
 ||r3sub.com/nb/
 ||r3sub.com/posters/00698128.jpg
@@ -22521,6 +22531,7 @@ zzzyk.com###Tinfo
 ||rf10b9mq8.com^
 ||rf23ecvf4.com^
 ||rf7wv5iip.com^
+||rfi50ystf0.com^
 ||rfidworld.com.cn/Notice/Home
 ||rfidworld.com.cn/js/RFID.js
 ||rfidworld.com.cn/js/RFIDExec.js
@@ -24628,6 +24639,7 @@ zzzyk.com###Tinfo
 ||vpeebbq.com^
 ||vps234.com/resources/images/hosting-promotion/
 ||vpsgu.cn^
+||vptosc3zro.com^
 ||vpubmi.com^
 ||vpw1lig85.com^
 ||vpx4fmj4z6.com^
@@ -26329,6 +26341,7 @@ zzzyk.com###Tinfo
 ||zgystsd.com^
 ||zgzxm.weathercn.com^
 ||zh4qnnf63.com^
+||zh8h597h9.com^
 ||zhainanba.org/ac/
 ||zhangchi.work^
 ||zhangfeiyijuepifa.com^
