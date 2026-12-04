@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-03 09:35:55
-! Total count: 26614
+! Version: 2026-12-04 08:47:12
+! Total count: 26628
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -7355,6 +7355,7 @@ html-js.com##div[style="margin:10px auto;width:1000px;"]
 htmleaf.com##.htmleaf-adv
 htmlsucai.com,sucai8.cn,ui.cn#@#.adv_img
 httpcn.com##a[href^="http://www.okbmf.com/"] > img
+https://*.*/?$script,3p,header=link:/<https:\/\/googleads\.g\.doubleclick\.net>;/,domain=nanai.tw|foodieteller.com|candylife.tw|uptogo.com.tw|pokemonhubs.com|free.com.tw|daybuy.tw
 huaban.com###top_promotion
 huaban.com##.hb-ad
 huaban.com##.promotion
@@ -9046,8 +9047,6 @@ mysteel.com##body:style(background-image: none !important;)
 mytheme.cn##.ad01
 mywpku.com##.sidebar-recommended
 naifei.im##div[class^="wp-none"]
-nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##+js(abort-on-property-write, __PROXY_META)
-nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##+js(abort-on-property-write, __ad_unblock_id_obfuscation)
 nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##body .code-block
 nanfengyl.com##.index-top-ad1
 nanfengyl.com##.top-ad-txt
@@ -9855,6 +9854,11 @@ romzj.com##.sectionThree
 roomie.tw##div[id^="outer_Post"]
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > div[id^="ts_ad_native"])
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > ins)
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 rouman5.com###headlessui-portal-root
 rouman5.com##.col-md-4 > div.row:has(> div.col > div[style] > ins[id])
 rouman5.com##.col-md-4 > div.row:has(> div.col > h5:contains(支持一下吧))
@@ -12510,6 +12514,7 @@ zzzyk.com###Tinfo
 ||4y13js.work^
 ||4yduy53ik.com^
 ||4z48fqo12n.com^
+||4z6d2u4uu.com^
 ||4zm6p17ppr.com^
 ||5.61.55.143^
 ||5.ccutu.com^
@@ -16606,6 +16611,7 @@ zzzyk.com###Tinfo
 ||ekpafzj.com^
 ||ekpsn3kja.com^
 ||el2m3qr7v.com^
+||elbbpqdwh2.com^
 ||elclaq.icu^
 ||elecfans.com/images/*/675x90.
 ||elecfans.com/skin-*/images/banner_ad
@@ -17580,6 +17586,7 @@ zzzyk.com###Tinfo
 ||gp.zaiyunli.cn^
 ||gp123.cc/20*ad/
 ||gp2mi428s.com^
+||gp3p62y644.com^
 ||gpfwx.cn^
 ||gpu2rbzpe.com^
 ||gpxxbyf.cn^
@@ -17743,6 +17750,7 @@ zzzyk.com###Tinfo
 ||guwd.cn^
 ||guzsjdl.cn^
 ||gv0a0qcb0e.com^
+||gv0c5bmz8u.com^
 ||gvbhae0.com^
 ||gvje.cn^
 ||gvodieta.com^
@@ -20580,10 +20588,12 @@ zzzyk.com###Tinfo
 ||mhmciof8ef.com^
 ||mhslbgk.cn^
 ||mhukzoikt.com^
+||mhw00qjpn.com^
 ||mhysbwo.xyz^
 ||mi.gdt.qq.com^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mianbao99.com/a/mianbao
 ||miaoshangmanhua.com/template/pc/skin01/images/250_250.
 ||miaoshu6.com/static/js/read.
@@ -24181,6 +24191,7 @@ zzzyk.com###Tinfo
 ||udn.com^*/ad/
 ||udnfunlife.com/mall/cus/cat/OutWebAd.do
 ||udtnjdhtdb.com^
+||udyfuqdqndbwef.com^
 ||ue.17173cdn.com/a/www/index/*/js/seed.js
 ||ue8im.com^
 ||ueaeahze.com^
@@ -24623,6 +24634,7 @@ zzzyk.com###Tinfo
 ||vokwlch.xyz^
 ||volcano93.top^
 ||volgreal.com^
+||volleyball32.com^
 ||volume68.top^
 ||vophiptv.com^
 ||vorluic.cn^
@@ -24884,6 +24896,7 @@ zzzyk.com###Tinfo
 ||wenkuxiazai.com^*reward
 ||wenluoxi.com^
 ||wenshenbang.com^$3p
+||wenshushu.cn/ap/ad|
 ||wensixuetang.com^
 ||wenxue.weimeifan.net^
 ||wenxue.youzhicn.com^
@@ -25021,6 +25034,7 @@ zzzyk.com###Tinfo
 ||ws9jdpz802.com^
 ||wsa1ov5uo.com^
 ||wsacjdg.cn^
+||wsbjknoa.com^
 ||wschao.xyz^
 ||wsdfame.com^
 ||wshlcgj.com^
