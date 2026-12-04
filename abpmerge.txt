@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-04 08:47:12
-! Total count: 26628
+! Version: 2026-12-04 22:53:39
+! Total count: 26633
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12817,6 +12817,7 @@ zzzyk.com###Tinfo
 ||670t5x.cn^
 ||6726lmym.top^
 ||6789.net^$3p
+||67pu1g7bix.com^
 ||67qlvj0jcj.com^
 ||681znub3xp.com^
 ||6820tp1.com^
@@ -21267,6 +21268,7 @@ zzzyk.com###Tinfo
 ||o1.jyjyj.cn^
 ||o17kbwlq9p.com^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o2.jyjyj.cn^
 ||o28wg9kq8i.com^
 ||o2o.api.xiaomi.com^
@@ -21309,6 +21311,7 @@ zzzyk.com###Tinfo
 ||oekkuthy.com^
 ||oewtuho.cn^
 ||oeya.com^$domain=myptt.cc
+||of224usrpq.com^
 ||of384py2xt.com^
 ||offerwall.yandex.net^
 ||ofkccsp35i.com^
@@ -22580,6 +22583,7 @@ zzzyk.com###Tinfo
 ||right.com.cn/logo/*.gif
 ||right.com.cn/logo/yyb.png
 ||riilabmhzs.icu^
+||riilowasuc.icu^
 ||riju.com/pr/$domain=jpfans.com|jpseek.com
 ||rilwzsit.icu^
 ||rinshy17.xyz^
@@ -23551,6 +23555,7 @@ zzzyk.com###Tinfo
 ||t5a64j1v4.com^
 ||t5gp7rzz4.com^
 ||t6ec3seyq.com^
+||t77uhajw5f.com^
 ||t7cp4fldl.com^
 ||t7fv5mjt8i.com^
 ||t7h2otlhd.com^
