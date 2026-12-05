@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-04 22:53:39
-! Total count: 26633
+! Version: 2026-12-05 16:41:10
+! Total count: 26644
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12330,6 +12330,7 @@ zzzyk.com###Tinfo
 ||3f1l3f80xm.com^
 ||3f6e7oacgi.com^
 ||3fcu1sqox2.com^
+||3fqhf6ti2.com^
 ||3g.cn/baidualading/
 ||3g.cn/index.php?s=Index/adv&
 ||3g.qq.com/lview?
@@ -12357,6 +12358,7 @@ zzzyk.com###Tinfo
 ||3lbqpzrlmz.com^
 ||3llzzztmz.com^
 ||3lxk4afsb.com^
+||3n8jw0lox.com^
 ||3nopvvhju5.com^
 ||3o6a7kbcwo.com^
 ||3p8801.co^
@@ -13031,6 +13033,7 @@ zzzyk.com###Tinfo
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
+||7v53dxikm.com^
 ||7w7kditsz.com^
 ||7wzx9.com/tbad.
 ||7x7n.com/static/image/888.jpg
@@ -14171,6 +14174,7 @@ zzzyk.com###Tinfo
 ||att.ydss.cn/attachments/portal/
 ||attainder41.com^
 ||attendant36.top^
+||atuxgizstgpwkl.com^
 ||aty.sohu.com/v?
 ||aty.sohu.com^
 ||atyun.com/wp-content/themes/xmag/js/ad.js
@@ -16128,6 +16132,7 @@ zzzyk.com###Tinfo
 ||djicdn.com/uploads/ad_image_file/
 ||djname.info^
 ||djs.baomihua.com^
+||djtrwjhlz.com^
 ||djv99sxoqpv11.cloudfront.net^
 ||djx3um1my.com^
 ||dkaktsb.icu^
@@ -17244,6 +17249,7 @@ zzzyk.com###Tinfo
 ||g4d2cox74f.com^
 ||g4dgp989f.com^
 ||g4z8712756.com^
+||g5by4yd5y.com^
 ||g5xu1dslr6.com^
 ||g64njjhyh.com^
 ||g66ryy88z.com^
@@ -18561,6 +18567,7 @@ zzzyk.com###Tinfo
 ||igamepark.biz/ads_output.php
 ||igetnaughty.com^
 ||igexin.com^
+||igidx20u6.com^
 ||ignslkgs.com^
 ||ignulsniy.com^
 ||igscn.com^
@@ -19144,6 +19151,7 @@ zzzyk.com###Tinfo
 ||jiumai88.com^
 ||jiuyuntian3.cn^
 ||jixgkxfhfp.icu^
+||jixgylusaz.icu^
 ||jixmlx.xyz^
 ||jiyingdm.com/js/loadingshow.html
 ||jiz4pa4hu.com^
@@ -20272,6 +20280,7 @@ zzzyk.com###Tinfo
 ||lxbndh.xyz^
 ||lxg8s.xyz^
 ||lxksalary.com^
+||lxrc3jul4.com^
 ||lxrjekw.com^
 ||lxting.com^
 ||lyajuchnb.com^
@@ -23546,6 +23555,7 @@ zzzyk.com###Tinfo
 ||t23o.cn^
 ||t28goe.cn^
 ||t298jlqqf.com^
+||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
 ||t2zfyxjj.icu^
@@ -23944,6 +23954,7 @@ zzzyk.com###Tinfo
 ||trlzqly.com^
 ||trognoi.com^
 ||trombone48.com^
+||trouble54.com^
 ||trouupjeu.com^
 ||trowel03.com^
 ||trowel67.com^
