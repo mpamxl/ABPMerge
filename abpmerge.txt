@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-05 16:41:10
-! Total count: 26644
+! Version: 2026-12-06 16:42:11
+! Total count: 26656
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12012,6 +12012,7 @@ zzzyk.com###Tinfo
 ||1uei2j0mz0.com^
 ||1ujz59h62z.com^
 ||1urjtp1t6.com^
+||1v8s1md377.com^
 ||1vd2esrss.com^
 ||1w73a5d.cn^
 ||1weorpu.com^
@@ -12405,6 +12406,7 @@ zzzyk.com###Tinfo
 ||4199tv.com^
 ||41grk.icu^
 ||41vtzzt0s.com^
+||41y6xq3e4i.com^
 ||4275.com/css/91kf.
 ||42mu2c4akt.com^
 ||42vaywaovr.com^
@@ -12884,6 +12886,7 @@ zzzyk.com###Tinfo
 ||6o719vq4x.com^
 ||6ogiuks905.com^
 ||6ovzwbq4o.com^
+||6oyp8fdhex.com^
 ||6p6vcukqz.com^
 ||6park.com/img/*0.gif
 ||6park.com/parks/$script
@@ -14671,6 +14674,7 @@ zzzyk.com###Tinfo
 ||bikemanw.com^
 ||biketo.com/d/file/p/
 ||bilibilijj.com/image/right_bottom.gif
+||bimbahnsgd.icu^
 ||bimbutzhlm.icu^
 ||bimiacg*.net/template/JOELEO/asset/js/jquery.leeleo.js
 ||bimiacg4.net/template/JOELEO/asset/js/jquery.common.js
@@ -16361,6 +16365,7 @@ zzzyk.com###Tinfo
 ||duouoo.com/vss/wz
 ||duoyi.com/welcome/$popup
 ||dup.baidustatic.com^
+||durh8bqy5e.com^
 ||dushiyanqing.net/mobile/lib/ccppcc.js
 ||duvm2tveip.com^
 ||duxingangtiaoban.com^
@@ -17149,6 +17154,7 @@ zzzyk.com###Tinfo
 ||ftiodfqk.com^
 ||ftqn9wedv.com^
 ||ftrgpdecexhzto.com^
+||fu9v9kac4f.com^
 ||fuentekj.com^
 ||fuimg.com/1/66795b80a792fb96.png
 ||fuimg.com^$domain=678cn.com|cfzhushou.com
@@ -17260,6 +17266,7 @@ zzzyk.com###Tinfo
 ||g86a0qbf1h.com^
 ||g89eyc8a1.com^
 ||g8nwdolod.com^
+||g94qqcmsqw.com^
 ||g9cvic3khh.com^
 ||ga1.3dmgame.com^
 ||gaglxx.com/5_
@@ -18362,6 +18369,7 @@ zzzyk.com###Tinfo
 ||hv7w3au49.com^
 ||hvdath.xyz^
 ||hvqyf.cn^
+||hw8jjyemv9.com^
 ||hweianpqxl.icu^
 ||hweiopvvxd.icu^
 ||hwfoct.icu^
@@ -20221,6 +20229,7 @@ zzzyk.com###Tinfo
 ||lslbahl.top^
 ||lsoclwa.icu^
 ||lt3f9p5ox2.com^
+||lt51ysm6y7.com^
 ||ltbbjzwmdavdny.com^
 ||ltdzz.com^
 ||ltht.tech^
@@ -23936,6 +23945,7 @@ zzzyk.com###Tinfo
 ||trapezium69.top^
 ||trapezoid76.com^
 ||travel44.top^
+||traveling76.com^
 ||trc.taboola.com^
 ||treatment11.top^
 ||trebleperfect.com^$3p
@@ -24766,6 +24776,7 @@ zzzyk.com###Tinfo
 ||w41.i7x3.fun^
 ||w4b52osbr5.com^
 ||w4nw434j7n.com^
+||w4p6yyta9s.com^
 ||w505cb.cc^
 ||w505cb.com^
 ||w510e2.com^
@@ -26083,6 +26094,7 @@ zzzyk.com###Tinfo
 ||yvdb.cn^
 ||yvsnhc.com^
 ||yw800.com.cn^
+||ywasssvozjbewl.com^
 ||ywkkmze.cn^
 ||ywnrqpd.xyz^
 ||ywsywh.cn^
