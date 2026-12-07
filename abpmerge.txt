@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-06 16:42:11
-! Total count: 26656
+! Version: 2026-12-07 21:10:40
+! Total count: 26667
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -6884,6 +6884,7 @@ ggjav.com###ads_6
 ggjav.com,porn87.com##+js(abort-current-script, $, popunder)
 gh-proxy.com##.w-full:has(> a[rel$="sponsored"])
 gh-proxy.com##section.z-10 > div.w-full:has(> a[rel*="sponsored"])
+gh-proxy.org,gh-proxy.com,juejin.im##.banner-section
 ghxi.com###respond + div
 ghxi.com##.ad_single_12
 ghxi.com##.entry-content > div[style^="position:"]
@@ -8217,7 +8218,6 @@ jstv.com##.TuiGuang
 jstv.com##.jadv
 jthysh.com##.box980
 jucha.com##.money_item
-juejin.im##.banner-section
 juejin.im##.feedAdsense
 juksy.com###cover.modal__mask
 juksy.com##.ad__wrap
@@ -11646,6 +11646,7 @@ zzzyk.com###Tinfo
 ||0lai5bvkg.com^
 ||0m483y7.cn^
 ||0mkeb9vth.com^
+||0nbwsbpng.com^
 ||0nh9bt6v6a.com^
 ||0ns32h.com^
 ||0nyzdw2maq.com^
@@ -11992,6 +11993,7 @@ zzzyk.com###Tinfo
 ||1okxxe67d.com^
 ||1ovzgs15u.com^
 ||1p5j4qb3zc.com^
+||1phnr4w78.com^
 ||1phyxws373.com^
 ||1ppt.com/ad$image
 ||1pt7wq8di.com^
@@ -13284,6 +13286,7 @@ zzzyk.com###Tinfo
 ||99d8z9oqnu.com^
 ||99danji.com/kchtml/
 ||99lb.net/index_files/*/970
+||99mh2epeb.com^
 ||99mst.com/upfiles/adv/main02.jpg
 ||99nets.com/kfb/index.html
 ||99tianji.com/hack/
@@ -14049,6 +14052,7 @@ zzzyk.com###Tinfo
 ||aoyou4.top^
 ||aoyou5.top^
 ||aparvibices.com^
+||apbt38tex.com^
 ||apdfmhp.cn^
 ||apfobmfr.cn^
 ||api-a.ganjingworld.com/*/adsserver/get-vast-xml/
@@ -16619,6 +16623,7 @@ zzzyk.com###Tinfo
 ||ek946br7uy.com^
 ||ekdky.cn^
 ||eklzt1bvv.com^
+||eknpl8bhz.com^
 ||ekpafzj.com^
 ||ekpsn3kja.com^
 ||el2m3qr7v.com^
@@ -21837,6 +21842,7 @@ zzzyk.com###Tinfo
 ||pmt0g2rugw.com^
 ||pmvlwjy.cn^
 ||pmxalz.xyz^
+||pn42gxzur.com^
 ||pn9f3utrxu.com^
 ||pnhp3x1.com^
 ||pniao99.com/statics/js/stat.js
@@ -22884,6 +22890,7 @@ zzzyk.com###Tinfo
 ||sbcjahdc.com^
 ||sbdebcz.cn^
 ||sbeaje.com^
+||sbjwi560s.com^
 ||sbldw.cn^
 ||sbo8.com/static/theme/js/bottom.
 ||sbpb1.chuiyue.com^
@@ -23682,6 +23689,7 @@ zzzyk.com###Tinfo
 ||tetrahedron55.com^
 ||teusyxz.icu^
 ||texnet.com.cn/images/cnbanner/
+||textbook98.com^
 ||tezeoddo.com^
 ||tf.360.cn^
 ||tfbulkidn.com^
@@ -23762,6 +23770,7 @@ zzzyk.com###Tinfo
 ||tiantianzhibo.com/js/banner.js
 ||tiantianzhibo.com/sda/$image
 ||tianyuewangluo.top^
+||tibjkdhsma.icu^
 ||tibjwishrj.icu^
 ||tiexing.com^$3p
 ||tiexue.net/domain-policy/
@@ -24453,6 +24462,7 @@ zzzyk.com###Tinfo
 ||v3pnvck24.com^
 ||v4dwkcv.com/html/click/
 ||v4dwkcv.com^
+||v4hxv1tw0.com^
 ||v4ox630nia.com^
 ||v53groc9v.com^
 ||v5rv8mnfk.com^
@@ -25272,6 +25282,7 @@ zzzyk.com###Tinfo
 ||wzctuv.xyz^
 ||wzehmoil.com^
 ||wzjs1.oss-accelerate.aliyuncs.com^
+||wzwkckcqfmpmil.com^
 ||x.yaohuo.me^
 ||x0.ifengimg.com/feprod/c/web/d/pc_bottom.js
 ||x01omk083.com^
