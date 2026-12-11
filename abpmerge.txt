@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-09 22:55:54
-! Total count: 26694
+! Version: 2026-12-11 00:52:24
+! Total count: 26703
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -11125,7 +11125,11 @@ x.com/*/videoads/
 x3cn.com###portal_block_12045
 x3cn.com##body > div#qmenu_menu ~ div[style]:has(> a[target="_blank"])
 x3cn.com##div[style="margin:3px auto"] + table
+x6d.com##.dad.addd
+x6d.com##.index-top-ad
+x6d.com##.index-wz-ad
 x6d.com##li:has(> .myad)
+x6d.com##li:has(> a[rel~="sponsored"])
 x6d.com,xiaodao0.com##a[href^="/ad."]
 x6g.com##.addd
 x6g.com##.news-article_container > ul > li[class]:has(> a[href^="/ad.php?aHR0c"])
@@ -13311,6 +13315,7 @@ zzzyk.com###Tinfo
 ||9dl3w12u5.com^
 ||9duw.com/js/sj
 ||9duw.com/pic/
+||9e09x6pgkh.com^
 ||9ep0z3su1e.com^
 ||9eys3zjja.com^
 ||9ez.me/embd.php?type=
@@ -15992,6 +15997,7 @@ zzzyk.com###Tinfo
 ||delivery-pc.wasu.cn/d/frontJs/3.0$redirect=noop.js,domain=wasu.cn,script
 ||delivery-pc.wasu.cn/d/js/
 ||delivery.wasu.cn^
+||dell.com^$domain=kmh001.com
 ||demaxiya.com/v4/dd/
 ||dependence39.com^
 ||deqixs.com/config/
@@ -17498,6 +17504,7 @@ zzzyk.com###Tinfo
 ||gk1.zjbiz.net^
 ||gk99.com/static/js/a-d-sys.js
 ||gkhergik.com^
+||gkhvwn.com^
 ||gkjmev3.com^
 ||gklsfigkom.com^
 ||gknybkl.cn^
@@ -19661,6 +19668,7 @@ zzzyk.com###Tinfo
 ||kmbvclcac.com^
 ||kmdjdu5cc.com^
 ||kmgfjc.cn^
+||kmh001.com/images/ad/
 ||kmhmyaj.cn^
 ||kmhnk00.com^
 ||kmihknj.cn^
@@ -23211,6 +23219,7 @@ zzzyk.com###Tinfo
 ||smartmail.cyou^
 ||smartmuchang.com^
 ||smartnextusa.com^
+||smashing64.com^
 ||smetrics.samsung.com^
 ||smfjfgie.xyz^
 ||smkqwa.icu^
