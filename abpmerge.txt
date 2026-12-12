@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-11 00:52:24
-! Total count: 26703
+! Version: 2026-12-12 00:58:11
+! Total count: 26709
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12894,6 +12894,7 @@ zzzyk.com###Tinfo
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6n2443d64.com^
 ||6n528aywi9.com^
 ||6o04ylee62.com^
 ||6o2k80jf8w.com^
@@ -13896,6 +13897,7 @@ zzzyk.com###Tinfo
 ||akcnkancklankl.com^
 ||akcuqkr.com^
 ||akdie.xyz^
+||akh4js54f.com^
 ||akmh074.vip^
 ||akmh080.vip^
 ||akqipai.com/m/Tpl/v3/js/indexbottom.js
@@ -15040,6 +15042,7 @@ zzzyk.com###Tinfo
 ||c0.ifengimg.com^
 ||c0leri9om.com^
 ||c0nmelm3y2.com^
+||c0udfslov.com^
 ||c0xz0b2dy.com^
 ||c1.4qx.net^
 ||c1.chajiaotong.com^
@@ -15077,6 +15080,7 @@ zzzyk.com###Tinfo
 ||c7bijgz6zr.com^
 ||c81.ipanocloud.com^
 ||c8q27tqnaw.com^
+||c8usy2ixx.com^
 ||c918sslye.com^
 ||c9pgryrmt4.com^
 ||c9r05q.com^
@@ -22996,6 +23000,7 @@ zzzyk.com###Tinfo
 ||seijlfsx.com^
 ||selornews.com^
 ||semicircle59.com^
+||seminar87.com^
 ||senior82.com^
 ||sensifyfugged.com^
 ||sentcss.com/get/cors/spread/
@@ -25654,6 +25659,7 @@ zzzyk.com###Tinfo
 ||xnm4x0ali.com^
 ||xnnews.com.cn/adgl/
 ||xnnews.com.cn/tpl/material/
+||xnnz4zl7q.com^
 ||xnrinp.icu^
 ||xnzetb.xyz^
 ||xnzxeu.com^
