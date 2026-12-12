@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-12 00:58:11
-! Total count: 26709
+! Version: 2026-12-12 23:30:05
+! Total count: 26715
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12198,6 +12198,7 @@ zzzyk.com###Tinfo
 ||2pbskwnni.com^
 ||2pogg4c.cn^
 ||2pqma2nuv.com^
+||2q09zlupl7.com^
 ||2qpqwkx.cn^
 ||2r1jqii2c.com^
 ||2r2zhs64a7.com^
@@ -13105,6 +13106,7 @@ zzzyk.com###Tinfo
 ||86uk.com/uploads/*0.gif
 ||86uk.com/uploads/*0x
 ||86uk.com^$subdocument
+||86w26080j6.com^
 ||876920.com^
 ||877mcpiom.com^
 ||87asa.com^
@@ -19274,6 +19276,7 @@ zzzyk.com###Tinfo
 ||jpgupp8mi.com^
 ||jpqed.xyz^
 ||jptifzvqhanvha.com^
+||jpui6adfde.com^
 ||jpush0b.xyz^
 ||jpvrbt.xyz^
 ||jpysvip.net/ad/
@@ -22585,6 +22588,7 @@ zzzyk.com###Tinfo
 ||reservation35.top^
 ||resource.baomihua.com^
 ||restorationbowelsunflower.com^
+||restroom23.com^
 ||retrieval-bd.duote.com^
 ||reversible68.com^
 ||revocation30.com^
@@ -25025,6 +25029,7 @@ zzzyk.com###Tinfo
 ||wipew.com^
 ||wisteria37.top^
 ||wit.qq.com^$3p
+||wityd3uuym.com^
 ||wj.jiancai365.cn^
 ||wj8i1rlp2b.com^
 ||wk5fo6pyf.com^
@@ -25891,6 +25896,7 @@ zzzyk.com###Tinfo
 ||ycglik.icu^
 ||ycikokryl.com^
 ||yckamq.xyz^
+||ycrzo5n1vj.com^
 ||yczl5qg8jr.com^
 ||yd.gxdianhua.com^
 ||yd.linjuyihao.com^
