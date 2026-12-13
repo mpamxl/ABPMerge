@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-12 23:30:05
-! Total count: 26715
+! Version: 2026-12-13 23:19:41
+! Total count: 26722
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -2980,7 +2980,6 @@ $websocket,domain=wap.yushuwu.cloud
 445nan.com##+js(set-constant, coupletData, [])
 445nan.com##+js(set-constant, midData, [])
 445nan.com##+js(set-constant, topData, [])
-445nan.com#@#.ad-box:not(#ad-banner):not(:empty)
 4c.cn##div[id^="mid_ad"]
 4c.cn##div[id^="top_ad"]
 4gamers.com.tw##.aroma-home-page-float-ads
@@ -15268,6 +15267,7 @@ zzzyk.com###Tinfo
 ||cf7xvu3z6z.com^
 ||cfdns.vip^
 ||cfepws.com^
+||cfq892pkj.com^
 ||cfssi03yg3.com^
 ||cftiqxg3mp.com^
 ||cfzhushou.com^*/King_Chance_Layer.js
@@ -16499,6 +16499,7 @@ zzzyk.com###Tinfo
 ||e4iwtfza99.com^
 ||e4qn0um0b.com^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e5nnk.com^
 ||e68k5d1yw6.com^
 ||e75liqii98.com^
@@ -16631,6 +16632,7 @@ zzzyk.com###Tinfo
 ||ehfjup.xyz^
 ||ehh91kb6ic.com^
 ||ehk.trenhdg.com^
+||ehkyqsuth.com^
 ||ehsf5afviv.com^
 ||ehvkaakviw.com^
 ||ei6udchhys.com^
@@ -17177,6 +17179,7 @@ zzzyk.com###Tinfo
 ||fsxqfjkg.com^
 ||fszpzd.xyz^
 ||ft.com/a.html
+||ft114i56v.com^
 ||ft8e.top^
 ||ftchinese.com/a.html
 ||ftchinese.com/m/marketing/
@@ -21600,6 +21603,7 @@ zzzyk.com###Tinfo
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
+||p7kgoxrho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
@@ -22578,6 +22582,7 @@ zzzyk.com###Tinfo
 ||replays.net/j/pinglunshang.png
 ||report123.help^
 ||reportlog.dftoutiao.com^
+||represent27.com^
 ||requirejs.cn/ts.png
 ||requisite57.com^
 ||res*.pinpai8.cn^
@@ -22694,6 +22699,7 @@ zzzyk.com###Tinfo
 ||rnikvuneo.com^
 ||rnrjpr8gc.com^
 ||rnvwzd0t9.com^
+||rnzmwexic.com^
 ||rofnjd.icu^
 ||roj7ah16d.com^
 ||romiyee.icu^
@@ -25783,6 +25789,7 @@ zzzyk.com###Tinfo
 ||xxmh645.com^
 ||xxniln.xyz^
 ||xxp4802or.com^
+||xxrcueex1.com^
 ||xxsmad4.com^
 ||xxsmad7.com^
 ||xxsmcps.com^
