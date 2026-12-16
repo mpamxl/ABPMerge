@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-15 04:14:11
-! Total count: 26743
+! Version: 2026-12-16 03:19:32
+! Total count: 26749
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -1362,7 +1362,7 @@ $popup,3p,domain=76fengyun.com|avsdown.com|downdv.com|downdvs.com|downhhh.com|im
 $script,3p,denyallow=bsgslb.com|bytecdntp.com,domain=m.shuhaige.net
 $script,3p,denyallow=cdn.yinghuazy.xyz|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|cloudflare.net|rabbitstream.net|x.com,_,domain=mxdm.xyz
 $script,3p,denyallow=unpkg.zhihu.com,domain=52niuyan.cc
-$script,3p,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.forum|xunleisou.info|xunleisou.life
+$script,3p,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.pics
 $script,3p,domain=cilimao.co|cilimao.one
 $script,3p,domain=colamanga.com
 $script,3p,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkitty.asia|torrentkitty.cam|torrentkitty.ink|torrentkitty.io|torrentkitty.live|torrentkitty.lol|torrentkitty.net|torrentkitty.one|torrentkitty.tv|torrkitty.com
@@ -18091,6 +18091,7 @@ zzzyk.com###Tinfo
 ||hello-jm.com/foot.js
 ||hellocenter.xyz^*.mp4$redirect=noop-1s.mp4,domain=localmv1.com,media
 ||hellogithub.com/v1/advert/
+||hen0.com/js/commontj01.js
 ||henan.sina.com.cn/iframe/7/
 ||henan100.com/d/file/indexad/
 ||henanqiuzhige.com^
@@ -18200,6 +18201,7 @@ zzzyk.com###Tinfo
 ||hjtedf.xyz^
 ||hk-pub.com/forum/images/2009/gifbanner
 ||hk-pub.com/forum/images/banner/
+||hkai.io^
 ||hkb123.com/plus/show.php
 ||hkcoding.com/chequeconvert/img/grammarly-
 ||hkcoding.com/img/
@@ -18625,6 +18627,7 @@ zzzyk.com###Tinfo
 ||igamepark.biz/ads_output.php
 ||igetnaughty.com^
 ||igexin.com^
+||iggdf88.com^
 ||igidx20u6.com^
 ||ignslkgs.com^
 ||ignulsniy.com^
@@ -19642,6 +19645,7 @@ zzzyk.com###Tinfo
 ||kgfjrb711.com^
 ||kgihdv57il.com^
 ||kgou4s5dz.com^
+||kh60iqag4.com^
 ||kheejcqnll.com^
 ||kheivutb.com^
 ||khgjfm16.com^
@@ -21876,6 +21880,7 @@ zzzyk.com###Tinfo
 ||pkvs.com/public/as.js
 ||pkwnpgsex.com^
 ||pkytxfiin.com^
+||pl3quqopi.com^
 ||pl520.com^$3p
 ||pl53l7tyw.com^
 ||pl7ncaj0b.com^
@@ -24847,6 +24852,7 @@ zzzyk.com###Tinfo
 ||w18.9939.com^
 ||w19lu17a2.com^
 ||w1irjtvdt4.com^
+||w2byxi37n.com^
 ||w2q5p09n8.com^
 ||w2qyyljk71.com^
 ||w3.ting55.com^
