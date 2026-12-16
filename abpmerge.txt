@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-16 03:19:32
-! Total count: 26749
+! Version: 2026-12-16 18:30:55
+! Total count: 26759
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -12757,6 +12757,7 @@ zzzyk.com###Tinfo
 ||5ntq14y5y.com^
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
+||5pb5kbx4i5.com^
 ||5pziu06m3k.com^
 ||5qnyx6k5w.com^
 ||5qpogztzt.com^
@@ -17272,6 +17273,7 @@ zzzyk.com###Tinfo
 ||fzddxwb7y3.com^
 ||fziydh0npy.com^
 ||fzlol.com/images/$script
+||fznmt5c71b.com^
 ||fzpchome.com/txt/$script
 ||fzu7rg.site^
 ||fzxiaoshuo.com/source/
@@ -19217,6 +19219,7 @@ zzzyk.com###Tinfo
 ||jixmlx.xyz^
 ||jiyingdm.com/js/loadingshow.html
 ||jiz4pa4hu.com^
+||jj0vthns6k.com^
 ||jj5zwmzcze.com^
 ||jjade.xyz^
 ||jjdk33.com^
@@ -19821,6 +19824,7 @@ zzzyk.com###Tinfo
 ||kvfskyv6h7.com^
 ||kvg2q75ps.com^
 ||kvno4qgv8n.com^
+||kvrpzamc.com^
 ||kvsqa.xyz^
 ||kvwssal.icu^
 ||kvxc7buwv3.com^
@@ -21405,6 +21409,7 @@ zzzyk.com###Tinfo
 ||ognujxj.cn^
 ||ogpdgve4v.com^
 ||oh100.com/js/pubuliu.
+||oh4jvaxpas.com^
 ||ohchehw.cn^
 ||ohdaqtkuvnt.in^
 ||ohlanaizn.com^
@@ -21619,6 +21624,7 @@ zzzyk.com###Tinfo
 ||p5jrngqnp.com^
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
+||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
 ||p6q6qpze3f.com^
@@ -21747,6 +21753,7 @@ zzzyk.com###Tinfo
 ||people.com.cn/img/gjt/
 ||pepnsnq.cn^
 ||pepwpv.icu^
+||perceptive47.com^
 ||performance89.com^
 ||periscope73.com^
 ||periscope80.com^
@@ -24510,6 +24517,7 @@ zzzyk.com###Tinfo
 ||uyux77jurw.com^
 ||uzhrtuyij.com^
 ||uzrtgekpw.com^
+||uzsp2p4ca8.com^
 ||uzt7ud70j1.com^
 ||v.adx.hubcloud.com.cn^
 ||v.center^$3p
@@ -25779,6 +25787,7 @@ zzzyk.com###Tinfo
 ||xukang09.cn^
 ||xukou.net^
 ||xulizui6.com^
+||xunlaot.com^
 ||xunsu.cc/js/indexbottom.js
 ||xuwfmhh.icu^
 ||xuzhi.net/uploadfile/poster/960x50.jpg
@@ -26609,6 +26618,7 @@ zzzyk.com###Tinfo
 ||zonyff.xyz^
 ||zoom.zshu.net^
 ||zotcjeig.xyz^
+||zotdqyanon.icu^
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
 ||zouqiuyyds.com^
 ||zowralr.cn^
