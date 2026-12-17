@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-16 18:30:55
-! Total count: 26759
+! Version: 2026-12-17 14:44:59
+! Total count: 26770
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -6225,6 +6225,7 @@ drv5.cn###xzq
 drvsky.com###bz_position
 drvsky.com##.zhongdian
 dshangyan.com##.advHeader
+dszhibo.cc##+js(abort-on-property-read, PynfdU)
 duangks.com###a_d_sidebar
 duba.com###J_BottomAdBan
 duba.com###J_BottomAdBan_bg
@@ -6887,6 +6888,7 @@ ggcj.com##.dbxf
 ggdoc.com.cn#@#.addiv
 ggjav.com###ads_6
 ggjav.com,porn87.com##+js(abort-current-script, $, popunder)
+gh-proxy.com##.block.w-full > a[target="_blank"]:has( > img + span)
 gh-proxy.com##.w-full:has(> a[rel$="sponsored"])
 gh-proxy.com##section.z-10 > div.w-full:has(> a[rel*="sponsored"])
 gh-proxy.org,gh-proxy.com,juejin.im##.banner-section
@@ -13047,6 +13049,7 @@ zzzyk.com###Tinfo
 ||7mxn77h4vr.com^
 ||7na721c64.com^
 ||7nb71ub2xi.com^
+||7ndwfkyel.com^
 ||7nwt5qq78.com^
 ||7oavaac8i.com^
 ||7p03iazo3n.com^
@@ -15672,6 +15675,7 @@ zzzyk.com###Tinfo
 ||cq2f5kn85c.top^
 ||cq5nsp7kya.com^
 ||cqbuchouhua.com^
+||cqdkxp5fh.com^
 ||cqg8zmtt3.com^
 ||cqoqpcc.icu^
 ||cqtlimi.cn^
@@ -15769,6 +15773,7 @@ zzzyk.com###Tinfo
 ||cw9twuas.xyz^
 ||cwandlf.top^
 ||cwc494e.cn^
+||cwi7dgpfj.com^
 ||cwmlm.com^$3p
 ||cww.net.cn/include/show.asp?boardID=
 ||cww.net.cn/js/urdev.js
@@ -16376,6 +16381,7 @@ zzzyk.com###Tinfo
 ||dstbekdf.xyz^
 ||dstbunkfw.xyz^
 ||dstmsz.click^
+||dszhibo.cc/tv/plus/load_dataapi.php
 ||dszvvdcmzxztte.com^
 ||dt243100.com^
 ||dtckvpc.cn^
@@ -17500,6 +17506,7 @@ zzzyk.com###Tinfo
 ||ghghgf.xuexiwa.com^
 ||ghjie.com/JS/youcegg.js
 ||ghjie.com/images/2012/images/bg
+||ghjyujgygjk.live^
 ||ghjyw4h23.com^
 ||ghland.site^
 ||ghost580.com/js/nei4.js
@@ -21558,6 +21565,7 @@ zzzyk.com###Tinfo
 ||overboard27.com^
 ||overcoat55.top^
 ||overflow33.com^
+||overnight22.com^
 ||overture34.top^
 ||ovgadhtcyvak.in^
 ||ovnrmvg.cn^
@@ -22339,6 +22347,7 @@ zzzyk.com###Tinfo
 ||qnywsrc.buzz^
 ||qo66feqfhs.com^
 ||qoa0vy22fy.com^
+||qobbt.top^
 ||qoilbsfwqd.net^
 ||qonkdwwf.net^
 ||qowfknlds.net^
@@ -24519,6 +24528,7 @@ zzzyk.com###Tinfo
 ||uzrtgekpw.com^
 ||uzsp2p4ca8.com^
 ||uzt7ud70j1.com^
+||uzyywphj4.com^
 ||v.adx.hubcloud.com.cn^
 ||v.center^$3p
 ||v.icbc.com.cn/userfiles/ADResources/$domain=icbc.com.cn
@@ -24589,6 +24599,7 @@ zzzyk.com###Tinfo
 ||vbnmjjda.xyz^
 ||vbunpfvdn.com^
 ||vbw3q6jxn.com^
+||vcbqs4tmw.com^
 ||vchhgjkbod.icu^
 ||vclunl.icu^
 ||vcsc1fp2f.com^
@@ -26035,7 +26046,6 @@ zzzyk.com###Tinfo
 ||yimg.com/no/$domain=~yahoo.com
 ||yimuhe.com/n_ad/
 ||yin1.zgpingshu.com^
-||yinghua8.*/bar/
 ||yinghuavideo.com/bar/
 ||yingnanyqq.com^
 ||yingshizxw.com/js/tc/
@@ -26289,6 +26299,7 @@ zzzyk.com###Tinfo
 ||z3uf7yie2f.com^
 ||z3vkcnj9f.com^
 ||z3yfkdjd.icu^
+||z49u4h2o5.com^
 ||z4a.net^$domain=aotu43.com|9xav.cc
 ||z4tnhm97b.com^
 ||z5c4tnjw6p.com^
