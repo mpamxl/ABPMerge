@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-17 20:08:49
-! Total count: 26772
+! Version: 2026-12-18 14:30:16
+! Total count: 26781
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -1519,7 +1519,7 @@ $websocket,domain=wap.yushuwu.cloud
 .fun/*/17*/*.css?r=0$third-party
 .fun/ad/
 .gif$3p,domain=zxc.dongludi.top|m.7ktw.com|922tp.com|cl.wpio.xyz|yasem5.com|1024pa.com|avbebe.com|cb.wpio.xyz
-.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com
+.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
 .gif|$3p,domain=91xx133.cc
 .gif|$domain=/87[0-9]{2}ck\.cc/
 .gif|$domain=18j.tv
@@ -2819,6 +2819,11 @@ $websocket,domain=wap.yushuwu.cloud
 32r.com##.gsxzdz > ul > dt
 32r.com##[onclick*="@"]
 32r.com##span + p + div > dt
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
 3322.cc###addr
 3322.cc##[onclick*=".gsxzq."]
 33am.cn##.bd_980_90
@@ -6779,11 +6784,6 @@ fxykx.com,pantsu.cat#@##banner_ad
 fznews.com.cn##.kuang100_right
 g-mh.org,godamh.com##.adshow
 g-years.com,ghoffice.cc,gpsuu.com,mydigit.cn###main > .textMes
-g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
-g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
-g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
-g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
-g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
 galacg.me##.sidebar-top
 galacg.me##a[href*="/game"]
 galacg.me,unecne.com##.metaslider
@@ -11680,6 +11680,7 @@ zzzyk.com###Tinfo
 ||0sxs.com/js/all.
 ||0tc1bdbgsm.com^
 ||0tkwnl1cw.com^
+||0tzyd4dq8c.com^
 ||0u9w05cxo.com^
 ||0v0qj9fnwf.top^
 ||0vpekhux1f.com^
@@ -14153,6 +14154,7 @@ zzzyk.com###Tinfo
 ||apsgo.com/go/
 ||aq0vs4ftni.com^
 ||aqc.gucheng.com^
+||aqcgskboy0.com^
 ||aqdy.net/js/banner.js
 ||aqdy.net/js/tj.js
 ||aqilk66444a.xyz^
@@ -16619,6 +16621,7 @@ zzzyk.com###Tinfo
 ||eduizioq.com^
 ||eduuu.com/website/public_js/pc_aso.js
 ||edyr2ip7zg.com^
+||edyt1mcjm4.com^
 ||ee.shixunwang.net^
 ||ee021.com/Runtime/js/
 ||eedudwr.cn^
@@ -18835,6 +18838,7 @@ zzzyk.com###Tinfo
 ||inte.sogou.com^
 ||inte.sogoucdn.com^$domain=~index.sogou.com|~zhishu.sogou.com
 ||intercede77.com^
+||interesting44.com^
 ||intimidatepropel.com^
 ||inudpbi.com^
 ||invalidation93.com^
@@ -19297,6 +19301,7 @@ zzzyk.com###Tinfo
 ||josqdb7jn4.com^
 ||jotedd.icu^
 ||jothvz.xyz^
+||joxgcqnnao.icu^
 ||jozx7iukw8.com^
 ||jp1357.com/addon/
 ||jp2468.com/addon/
@@ -21259,6 +21264,7 @@ zzzyk.com###Tinfo
 ||nohcff.xyz^
 ||nongjitong.com/adm/
 ||norma-external-collect.meizu.com^
+||normally97.com^
 ||northcookie.xyz^
 ||notes-analytics-events.apple.com^
 ||notify.bugsnag.com^
@@ -21950,6 +21956,7 @@ zzzyk.com###Tinfo
 ||poqwua.cn^
 ||porn87.com/static/stream_ads/
 ||porqbb.icu^
+||portal.instruno.com/public3/json/a.json
 ||porthole58.top^
 ||pos.baidu.com^
 ||pos23t6jw.com^
@@ -24557,6 +24564,7 @@ zzzyk.com###Tinfo
 ||v4dwkcv.com^
 ||v4hxv1tw0.com^
 ||v4ox630nia.com^
+||v4xu4huain.com^
 ||v533u5akce.com^
 ||v53groc9v.com^
 ||v5rv8mnfk.com^
@@ -25199,6 +25207,7 @@ zzzyk.com###Tinfo
 ||wuliao.juqingba.cn^
 ||wuos2fhox.com^
 ||wuplexv.cn^
+||wuq8jsvy8u.com^
 ||wuqwruavhah.in^
 ||wuxingruoyin.top/public/*/plugins/
 ||wuyunks.com/1.
