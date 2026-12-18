@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-18 14:30:16
-! Total count: 26781
+! Version: 2026-12-18 20:14:11
+! Total count: 26783
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -24114,6 +24114,7 @@ zzzyk.com###Tinfo
 ||ttks.tw/js/otherad.
 ||ttkxny.com^
 ||ttly888.com^
+||ttqvocud.com^
 ||ttvosc.com^
 ||ttykabh.icu^
 ||ttzerqriro.com^
@@ -24571,6 +24572,7 @@ zzzyk.com###Tinfo
 ||v62hjyw4o.com^
 ||v6jt.cn^
 ||v700rtlhd.com^
+||v7d73e21yj.com^
 ||v7mf6q1mx.com^
 ||v84tz11w7.com^
 ||v85ps46o4.com^
