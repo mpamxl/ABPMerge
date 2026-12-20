@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-19 19:25:41
-! Total count: 26785
+! Version: 2026-12-20 13:56:20
+! Total count: 26796
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -15,7 +15,7 @@
 ###ZAML
 ###Zi_ad_a_H
 ###\31 280_adv
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ###aafoot.top_box
 ###aafoot[class^="top_box"]
 ###aaheadtop
@@ -11836,6 +11836,7 @@ zzzyk.com###Tinfo
 ||13afemc28.com^
 ||13hangpifa.com^
 ||13txt.net/js/ssgdd.
+||13ymospvsp.com^
 ||141h.com/data/attachment/noblock/cf/
 ||148a0hqnen.com^
 ||151xrobgqz.com^
@@ -12494,6 +12495,7 @@ zzzyk.com###Tinfo
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
+||4hu.tv/json/i/*.json
 ||4hw.com.cn/js/common.js
 ||4i2q0y9wv.com^
 ||4ikj2pbeqb.com^
@@ -12719,6 +12721,7 @@ zzzyk.com###Tinfo
 ||5edrgrnqg.com^
 ||5enhjla7z.com^
 ||5eyal1g5a9.com^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5fth4fidc4.com^
 ||5fz.cc/t/aimg/tao
@@ -13162,6 +13165,7 @@ zzzyk.com###Tinfo
 ||8fdmj67f5e.com^
 ||8feichai.com^
 ||8fjklyd4os.com^
+||8ftw3tdxgs.com^
 ||8g0j.cn^
 ||8g2a7mifv.com^
 ||8gp4wjq3.com^
@@ -14869,6 +14873,7 @@ zzzyk.com###Tinfo
 ||bp8mct71pn.com^
 ||bphzzzguoqrnxu.com^
 ||bpimg.com/4851/19f7543667f26682.jpg
+||bpk4w2ulox.com^
 ||bpucmkg.com^
 ||bpztsxx.com^
 ||bqdzvl.xyz^
@@ -16366,6 +16371,7 @@ zzzyk.com###Tinfo
 ||ds.ruanwengfa.com^
 ||ds1.kaijia.com^
 ||ds8k3y2d5n.com^
+||dsaki8cere.com^
 ||dsbjdeh.cn^
 ||dsbt7.com^
 ||dsdklnks.com^
@@ -18319,6 +18325,7 @@ zzzyk.com###Tinfo
 ||hqvldtiayuvrho.com^
 ||hqvrvageaf.com^
 ||hqzcths.cn^
+||hr9ybtxgwv.com^
 ||hrhojxbkc2.com^
 ||hrjg.com.cn^$3p
 ||hrmwxu.com^
@@ -18908,6 +18915,7 @@ zzzyk.com###Tinfo
 ||isine88.com^
 ||isky.ltd/skin/js/ad.js
 ||islbaho.top^
+||isrh8hj675.com^
 ||isso.com.cn/club/adv
 ||isso.com.cn^*/A-D/
 ||isthmus08.top^
@@ -21060,6 +21068,7 @@ zzzyk.com###Tinfo
 ||nar17stuqf.com^
 ||naryvz.xyz^
 ||natgeomedia.com/js/ads-parallax.
+||nauseated06.com^
 ||nawpush.com^
 ||nawpyd.icu^
 ||naxqhla.com^
@@ -22797,6 +22806,7 @@ zzzyk.com###Tinfo
 ||rszkhn.xyz^
 ||rt36a6gqfk.com^
 ||rt5x78mhcq.com^
+||rt6zaunou7.com^
 ||rta4z4ncsl.com^
 ||rtb.julang.taobao.com^
 ||rtborp.xyz^
@@ -23978,6 +23988,7 @@ zzzyk.com###Tinfo
 ||toaster22.com^
 ||toastspinner.com^
 ||tobapplog.ctobsnssdk.com^
+||tobjobbnmi.icu^
 ||toblog.ctobsnssdk.com^
 ||tocologist44.top^
 ||todayapp.tv^$popup,3p
