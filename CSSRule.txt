@@ -7658,6 +7658,7 @@ senfun.net##.player-recommend
 serengeseba.com##.content > li > a[href^="http"]
 seselah.com###video-ads
 setn.com###aspnetForm > .rightFloat
+setn.com##+js(remove-node-text, script, GoogleADExecute)
 setn.com##.e_ad
 sex-gen.com##.navi
 sex8.cc###nv > ul.cl > li > a[href^="http"]
