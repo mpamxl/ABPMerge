@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-22 15:25:25
-! Total count: 26815
+! Version: 2026-12-22 21:09:51
+! Total count: 26818
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -4175,6 +4175,7 @@ $websocket,domain=wap.yushuwu.cloud
 @@||mail.td^$generichide
 @@||manhua.weibo.com/adv/
 @@||manwa.me^
+@@||mashable.com/images/mashable-$domain=mashable.com
 @@||masterkong.com.cn/adimages/
 @@||mcbar.cn^$generichide
 @@||mcc.xunliandata.com/mci-reward/static/img/ad.
@@ -21392,6 +21393,7 @@ zzzyk.com###Tinfo
 ||o2x4h2txrc.com^
 ||o35jufwu6.com^
 ||o40d17vln.com^
+||o4sfphas9l.com^
 ||o522zsxbgf.com^
 ||o5y2zd1lq8.com^
 ||o8agbq0qwm.com^
@@ -23696,6 +23698,7 @@ zzzyk.com###Tinfo
 ||t2yaew3kt1.com^
 ||t2zfyxjj.icu^
 ||t33ng.com^
+||t3ibsq49vk.com^
 ||t4s8t6p39.com^
 ||t57u6anx2.com^
 ||t5a64j1v4.com^
