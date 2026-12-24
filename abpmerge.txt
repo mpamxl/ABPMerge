@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-23 20:58:21
-! Total count: 26448
+! Version: 2026-12-24 15:15:20
+! Total count: 26463
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -2537,6 +2537,8 @@ $websocket,domain=wap.yushuwu.cloud
 16888.com##.cardataclass
 168gamer.com,168gamer.net##.b_tad
 169bbs.com##.a_f
+169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
+169bbs.com##.wp[style="width:1200px;"]
 16fan.com##.item-newad
 16sucai.com##.pindao_ad2
 16sucai.com,bbxxbbs.net##table[width="960"]
@@ -4482,6 +4484,7 @@ $websocket,domain=wap.yushuwu.cloud
 @@||wandhi.com^$generichide
 @@||ware.shop.jd.com^$genericblock,generichide
 @@||webmail.smartlinkcorp.com/dotrans_20160909.php
+@@||wegame.com.cn/helper/$generichide
 @@||weibo.com/api/weipan/getAds
 @@||weibo.com/share/share.php$generichide
 @@||weithenn.org^$generichide
@@ -12476,6 +12479,7 @@ zzzyk.com###Tinfo
 ||4gamers.com.tw/site/iframe-aols/
 ||4grqz7x6z3.com^
 ||4gtv.tv/4gTV_OTT.json
+||4h9jxsx97z.com^
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
@@ -12799,6 +12803,7 @@ zzzyk.com###Tinfo
 ||63007.com:82/haodxi.js
 ||637o.top^
 ||63ef.com^*.js
+||63wtvn4rt3.com^
 ||63ys.com/*/gct.js
 ||63ys.com/ggg/
 ||644446.com^
@@ -14862,6 +14867,7 @@ zzzyk.com###Tinfo
 ||browser.sentry-cdn.com^$third-party
 ||browserkernel.baidu.com^
 ||browserscan.net/dist/adspower_zh.
+||bs2c383zj3.com^
 ||bsanciv.top^
 ||bsbaswq.cn^
 ||bsdgjmy.com^
@@ -15028,6 +15034,7 @@ zzzyk.com###Tinfo
 ||c114.com.cn/default_inc/a/images/
 ||c114.com.cn/js/channel.js
 ||c114.com.cn^*/js/ad_load-new.js
+||c13yw0ft3l.com^
 ||c166fuy29o.com^
 ||c1d8i3p6.com^
 ||c1km4.com/mobile/app.js
@@ -17367,6 +17374,7 @@ zzzyk.com###Tinfo
 ||gfblaghzk2.com^
 ||gfehmnq5e.com^
 ||gfh9j4wyub.com^
+||gfjfgl3cc6.com^
 ||gfnulonelb.com^
 ||gfrzzzx.cn^
 ||gfvip09at.com^
@@ -18728,6 +18736,7 @@ zzzyk.com###Tinfo
 ||inte.sogou.com^
 ||inte.sogoucdn.com^$domain=~index.sogou.com|~zhishu.sogou.com
 ||intercede77.com^
+||interesting29.com^
 ||interesting44.com^
 ||intimidatepropel.com^
 ||inudpbi.com^
@@ -19953,6 +19962,7 @@ zzzyk.com###Tinfo
 ||lijunkai.com^
 ||likdie.com^
 ||likelihood55.com^
+||likfyuha1h.com^
 ||limbecculvers.com^
 ||line1-log.biligame.net^
 ||linecg.com/uploads/banner/
@@ -21105,6 +21115,7 @@ zzzyk.com###Tinfo
 ||notlwkjg8.com^
 ||nourcomip.fun^
 ||novret.com/?clickid=
+||nowcuebnkd.icu^
 ||nownews.com/assets/js/setAds.js
 ||noxtzixkdg.com^
 ||npftmqv.cn^
@@ -21219,6 +21230,7 @@ zzzyk.com###Tinfo
 ||obmphi.xyz^
 ||obstetrician36.com^
 ||obv3epx22d.com^
+||occ4gaa8on.com^
 ||oceanbot-steam.com^
 ||ocvdi0rum.com^
 ||oczeilqyw.com^
@@ -23446,6 +23458,7 @@ zzzyk.com###Tinfo
 ||t5a64j1v4.com^
 ||t5gp7rzz4.com^
 ||t6ec3seyq.com^
+||t763tnrfrj.com^
 ||t77uhajw5f.com^
 ||t7cp4fldl.com^
 ||t7fv5mjt8i.com^
@@ -24017,6 +24030,7 @@ zzzyk.com###Tinfo
 ||u16d4beu5.com^
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
+||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
 ||u22088.com^
@@ -24512,6 +24526,7 @@ zzzyk.com###Tinfo
 ||voc.com.cn/adsClick/
 ||voc.com.cn/js/xc/
 ||voc.com.cn/static/web/js/creattwo11.js
+||vohhkihneg.icu^
 ||vokmhydy.xyz^
 ||vokwlch.xyz^
 ||volcano93.top^
