@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-26 19:48:19
-! Total count: 26491
+! Version: 2026-12-27 14:57:03
+! Total count: 26493
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -228,6 +228,7 @@
 ###widget-quan
 ###wp > .V-video-float
 ###wp > .V-videoFloat
+###wrapA .ad-banner
 ###xinnxi
 ###xqad
 ###xqad1
@@ -1141,7 +1142,6 @@
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="/dasp.php?a="]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[onclick*="棋牌"]
@@ -1997,13 +1997,6 @@ $websocket,domain=wap.yushuwu.cloud
 /images//ads/*
 /images/content/1436/*$domain=chineseinla.com
 /images/friend/*.webp?$domain=pornbest.org|pornlulu.com
-/images/masha*.gif
-/images/masha*.png
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /images/ta1234.js
 /img/91/*_1280_
 /img/91/*_600.
@@ -11991,6 +11984,7 @@ zzzyk.com###Tinfo
 ||1k2uh20wr.com^
 ||1kanz.cn^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1ketang.com/Runtime/js/play
 ||1ko8eg0c4.com^
 ||1l1.cc^
@@ -18042,6 +18036,7 @@ zzzyk.com###Tinfo
 ||hentaicomic.*/data/game/*/wap.gif
 ||heoddikvdm.com^
 ||heptagon54.com^
+||heqghz3kw.com^
 ||herculean57.com^
 ||herogame.com^$subdocument,domain=gamer.com.tw
 ||heshun365.cn^
@@ -18128,6 +18123,7 @@ zzzyk.com###Tinfo
 ||histats.com^
 ||histock.tw/ad/
 ||histogram33.com^
+||historical18.com^
 ||hitime5.com/skin/css/*.js
 ||hizechizr.com^
 ||hjbqnwb.com^
@@ -21798,6 +21794,7 @@ zzzyk.com###Tinfo
 ||polyfill-js.cn^
 ||polygon58.top^
 ||pop.wioau.com^$3p
+||popailhncb.icu^
 ||poqiod.com^
 ||poqjnkdsou.net^
 ||poqwnllkm.com^
@@ -22559,6 +22556,7 @@ zzzyk.com###Tinfo
 ||rlr1ubj9u.com^
 ||rltwz2cmo.com^
 ||rlvyrr.icu^
+||rm6e90ktz.com^
 ||rmhfrtnd.com^$3p
 ||rmhfrtnd.com^$third-party
 ||rmt827wgr.com^
@@ -23086,6 +23084,7 @@ zzzyk.com###Tinfo
 ||sledgehammer09.com^
 ||slfango.ltd^
 ||slit.cn/slimages/
+||slm8e8bqh.com^
 ||slonlyuse.shop^
 ||slprwfs5k.com^
 ||slsuggestion.live^
@@ -24073,6 +24072,7 @@ zzzyk.com###Tinfo
 ||u55011.com^
 ||u62x055tr.com^
 ||u67qpnaexu.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
@@ -24340,6 +24340,7 @@ zzzyk.com###Tinfo
 ||v1.phb123.com^
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
+||v15j7fju9.com^
 ||v1gyb.xyz^
 ||v2.dakang-energy.com^
 ||v2.gdt.qq.com^
@@ -24939,6 +24940,7 @@ zzzyk.com###Tinfo
 ||wpsxwkz.com^
 ||wpwpquse.cn^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqdro6us.icu^
 ||wqdwork.com^
 ||wqnggnse.fun^
