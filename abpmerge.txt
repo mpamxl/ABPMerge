@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-27 20:15:53
-! Total count: 26494
+! Version: 2026-12-28 18:19:44
+! Total count: 26503
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -11961,6 +11961,7 @@ zzzyk.com###Tinfo
 ||1chtx8re2.com^
 ||1cimslrk3.com^
 ||1dfsdfg.com^
+||1ea6hxuvxo.com^
 ||1ehioxpqe.com^
 ||1f0l.top^
 ||1fp9k4zrm.com^
@@ -13364,6 +13365,7 @@ zzzyk.com###Tinfo
 ||9rkh7nbaj.com^
 ||9s3g5vd8or.com^
 ||9sgckbc7e.com^
+||9skt5zqres.com^
 ||9soefyenw.com^
 ||9t9r2tkr9.com^
 ||9tata.com/js/Rand.js
@@ -13871,6 +13873,7 @@ zzzyk.com###Tinfo
 ||aixifan.com/apsdk/apsdk.js
 ||aixifan.com/cms/*/w/1160/h/100
 ||aiyangedu.com/static/cpt/pubuliu.
+||aiyangquans8.cn^
 ||aiyidu.com/aiyidu/adver/
 ||aiyuke.com/position_js*_*_
 ||aizhan.com/images/img/apicn.
@@ -15692,6 +15695,7 @@ zzzyk.com###Tinfo
 ||cslpf.cn^
 ||csnsqykc0.com^
 ||csom844jkc.com^
+||csowgaef7f.com^
 ||cspb1.5w5w.com^
 ||css.juqingba.cn^
 ||css.mangabz.com/*/mangabz/js/mobile/newyb.js
@@ -17603,6 +17607,7 @@ zzzyk.com###Tinfo
 ||gqwu.cn^
 ||gr8psejq9.com^
 ||graduate59.com^
+||graduation34.com^
 ||gralqithd.com^
 ||granbbkzs3.com^
 ||grandcomms.cn^
@@ -17820,6 +17825,7 @@ zzzyk.com###Tinfo
 ||h27aq0mc6.com^
 ||h2ji5.xyz^
 ||h2m1op6zw.com^
+||h2qusyzac3.com^
 ||h2tcbox.baidu.com^
 ||h32rbpk7ne.com^
 ||h40q9nv18.com^
@@ -18184,6 +18190,7 @@ zzzyk.com###Tinfo
 ||hnyishidengbao.com^$3p
 ||hnzzff.club^
 ||hoamt60fa.com^
+||hoeishbniy.icu^
 ||hohmanrtit.com^
 ||hohmaryt.com^
 ||hokkid5.com^
@@ -20154,6 +20161,7 @@ zzzyk.com###Tinfo
 ||lpasdfgwer.com^
 ||lpdm1k14h.com^
 ||lpeolfa.top^
+||lpiiqi.cn^
 ||lpjxzs.com^
 ||lpl.qq.com/*/data/LOL_MATCH2_NEWS_RECOMMEND_*_INFO.js
 ||lpmzt.cn^
@@ -21180,6 +21188,7 @@ zzzyk.com###Tinfo
 ||nvbrfj.icu^
 ||nvgst8gvjy.com^
 ||nvsheng.com/js/gg.js
+||nw5di44rrt.com^
 ||nweon.com/wp-content/repo/ad/
 ||nwera.xyz^
 ||nwhdrmll9l.com^
