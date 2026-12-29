@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-28 18:19:44
-! Total count: 26503
+! Version: 2026-12-29 16:04:32
+! Total count: 26521
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -3415,8 +3415,8 @@ $websocket,domain=wap.yushuwu.cloud
 </body>
 </html>
 <body>
-<center><h1>301 Moved Permanently</h1></center>
-<head><title>301 Moved Permanently</title></head>
+<center><h1>403 Forbidden</h1></center>
+<head><title>403 Forbidden</title></head>
 <hr><center>nginx/1.20.1</center>
 =AdCode_$script,3p
 =AdCode_sjdb
@@ -8774,6 +8774,8 @@ midifan.com##.mid-aaa
 midifan.com##.top-aaa
 miercn.com##.ad_list
 miercn.com##.show-img-box
+mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
+mikanani.me##.yz-home__ad
 mikanani.me##a[href][onclick*="'ad'"] > img[src^="/images/Masha/"]
 military.china.com##.item_list > .medialist
 military.china.com##.slide_doubleimg > .baiBox
@@ -11637,6 +11639,7 @@ zzzyk.com###Tinfo
 ||0elq99i0w.com^
 ||0er7pc8.xyz^
 ||0etmx4b4o.com^
+||0f8zvjr1i.com^
 ||0fs3mb0hh7.com^
 ||0fs6pe6w0j.com^
 ||0grzr3u2t.com^
@@ -13051,6 +13054,7 @@ zzzyk.com###Tinfo
 ||7scs.com/Public/img/list-
 ||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
+||7tze4m2zx.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
@@ -13527,6 +13531,7 @@ zzzyk.com###Tinfo
 ||aatv.app/sport/sport.js
 ||aaxggkj.com^
 ||ab.cnbanbao.com^
+||ab.hc23.com^
 ||ab.rejushe.com^
 ||ab1bhie0c.com^
 ||ab3de9.gamersky.com^
@@ -15800,6 +15805,7 @@ zzzyk.com###Tinfo
 ||d1net.com/index.php?m=poster&
 ||d1pmhihatyvp1k.cloudfront.net^
 ||d1q4x2p7t0gq14.cloudfront.net^
+||d1w62cjqn.com^
 ||d2.sina.com.cn^$object,script
 ||d2.yingyongge.com/*?*&$subdocument
 ||d20903hof2l33q.cloudfront.net^
@@ -17107,6 +17113,7 @@ zzzyk.com###Tinfo
 ||fraction05.com^
 ||fracture46.com^
 ||fragment.firefoxchina.cn/html/
+||fragrance96.com^
 ||frcykpk.cn^
 ||free-cdn.oss-cn-shanghai.aliyuncs.com^
 ||free3dgame.xyz^
@@ -17137,6 +17144,7 @@ zzzyk.com###Tinfo
 ||fsmhub.icu^
 ||fsmnmorgb.com^
 ||fsnpbh.xyz^
+||fspglsm.com^
 ||fstats.xyz^
 ||fsuooh.cc^
 ||fsxpdfugtwrzde.com^
@@ -18166,6 +18174,7 @@ zzzyk.com###Tinfo
 ||hlq07cj71c.com^
 ||hlstlyy.com^$3p
 ||hluraiwoy.com^
+||hlzmour.com^
 ||hlzyb.cn^
 ||hm.baidu.com^
 ||hmcubp.top^
@@ -18191,6 +18200,7 @@ zzzyk.com###Tinfo
 ||hnzzff.club^
 ||hoamt60fa.com^
 ||hoeishbniy.icu^
+||hoeishbniy.top^
 ||hohmanrtit.com^
 ||hohmaryt.com^
 ||hokkid5.com^
@@ -18600,6 +18610,7 @@ zzzyk.com###Tinfo
 ||ikjwmfeds.xyz^
 ||ikkdm.com/mg/show2.js
 ||iklda.cn^
+||ikldjra.com^
 ||iklparx8i.com^
 ||iknwqdpo.xyz^
 ||ikr42qvlg.com^
@@ -19802,6 +19813,7 @@ zzzyk.com###Tinfo
 ||l6h17ybxe.com^
 ||l7n5uc7at.com^
 ||l80ays.com^
+||l83ag8vxw.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
 ||l9moubljmc.com^
@@ -20903,6 +20915,7 @@ zzzyk.com###Tinfo
 ||n1yy6blznk.com^
 ||n2.hk/apps/car_feed/tb/*/banner.html
 ||n2.hk/promo/
+||n205l0wlt.com^
 ||n2bqyqg5u3.com^
 ||n2ivsbik2.com^
 ||n2m8u4ae9.com^
@@ -21241,6 +21254,7 @@ zzzyk.com###Tinfo
 ||o522zsxbgf.com^
 ||o5y2zd1lq8.com^
 ||o8agbq0qwm.com^
+||o8aztu8uc.com^
 ||o9gvxuj9t6.com^
 ||o9m5znv8ta.com^
 ||oa-panther.data.aliyun.com^$3p
@@ -21505,6 +21519,7 @@ zzzyk.com###Tinfo
 ||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
+||p6p5ux6ki.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
@@ -24350,6 +24365,7 @@ zzzyk.com###Tinfo
 ||v1.phb123.com^
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
+||v13hm902a.com^
 ||v15j7fju9.com^
 ||v1gyb.xyz^
 ||v2.dakang-energy.com^
@@ -24470,6 +24486,7 @@ zzzyk.com###Tinfo
 ||vhjjbdxycpdfrg.com^
 ||vhjxrj.xyz^
 ||vhk1icmps.com^
+||vhmrgc9ve.com^
 ||vhsutpgui.xyz^
 ||vhulan.com^
 ||vhutitpu.icu^
@@ -26366,6 +26383,7 @@ zzzyk.com###Tinfo
 ||zoom.zshu.net^
 ||zotcjeig.xyz^
 ||zotdqyanon.icu^
+||zotduwunoc.icu^
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
 ||zouqiuyyds.com^
 ||zowralr.cn^
