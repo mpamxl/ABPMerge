@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-31 15:52:36
-! Total count: 26541
+! Version: 2026-12-31 21:38:44
+! Total count: 26545
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -2211,6 +2211,7 @@ $websocket,domain=wap.yushuwu.cloud
 /scripts/snstyle.js?v=2$~third-party
 /scrollgg_index.js
 /sda/*$domain=chineseinla.com
+/sdk/ad/request$domain=oflgrjnqr.cc
 /secretmine_out.js
 /sfsafsadfjbbj-dsafjnb-1321533417.
 /shangvsnhfbrq220923.js
@@ -22302,6 +22303,7 @@ zzzyk.com###Tinfo
 ||qsptv.net/tpl/newstyle/js/pv.js
 ||qstzar.cn^
 ||qt4wieces3.com^
+||qtcqacxq.cc^
 ||qtd95fj.online^
 ||qtevriko.com^
 ||qtienly.top^
@@ -23135,6 +23137,7 @@ zzzyk.com###Tinfo
 ||smartmail.cyou^
 ||smartmuchang.com^
 ||smartnextusa.com^
+||smartrecoedge.com^
 ||smashing64.com^
 ||smetrics.samsung.com^
 ||smfjfgie.xyz^
@@ -26256,6 +26259,7 @@ zzzyk.com###Tinfo
 ||zglmvz.buzz^
 ||zglmvz.xyz^
 ||zgm1.com^
+||zgqqdllqu.cc^
 ||zgqsc3shr.com^
 ||zgttfnkcztzpjc.com^
 ||zgtwzq.xyz^
