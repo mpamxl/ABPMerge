@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ABP Merge Rules
 ! Description: 该规则合并自jiekouAD，AdGuard中文语言规则，easylistnocssrule，乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance，以及补充的一些规则，Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters
-! Version: 2026-12-30 21:43:47
-! Total count: 26533
+! Version: 2026-12-31 15:52:36
+! Total count: 26541
 ###ADtip
 ###ChapterView > .slide-baidu
 ###J_sideFooter.side_footer
@@ -15159,6 +15159,7 @@ zzzyk.com###Tinfo
 ||cbjs.baidu.com^
 ||cboufsrelp.com^
 ||cbqh4uqmzm.com^
+||cbrbbe4dv.com^
 ||cbu01.alicdn.com/img/ibank/2020/714/563/22725365417_967741881.jpg
 ||cbxp9xqbnh.com^
 ||cc-316.cc^
@@ -16119,6 +16120,7 @@ zzzyk.com###Tinfo
 ||dioimg.net/images/*.gif
 ||diouidlf98.com^
 ||diouy9cvtx.xyz^
+||directory88.com^
 ||disability29.top^
 ||discuss.com.hk/dfp_forum.php?au=Discuss_Web_
 ||discuss.com.hk/oath/
@@ -18463,6 +18465,7 @@ zzzyk.com###Tinfo
 ||i6nnwepgm.com^
 ||i7akpd1.xyz^
 ||i7bqmgn87.com^
+||i7ehpuusw.com^
 ||i7kawpnwhb.com^
 ||i7pnx0t.cn^
 ||i7xkqmhjw.com^
@@ -19921,6 +19924,7 @@ zzzyk.com###Tinfo
 ||lenovo.com.cn/lenovo/bid?clientType=
 ||lensdump.com/i/*.gif$badfilter
 ||leotard54.com^
+||leqeitdrii.icu^
 ||lestv1.icu^
 ||lestv10.icu^
 ||lestv7.icu^
@@ -20566,6 +20570,7 @@ zzzyk.com###Tinfo
 ||mg.zgcqxjzny.cn^
 ||mg0pfou5o.com^
 ||mg21.com/wp-content/uploads/ad/
+||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mgivkqk.cn^
 ||mgky6yjwq.com^
@@ -25236,12 +25241,14 @@ zzzyk.com###Tinfo
 ||x8s007rgs.com^
 ||x8wyxfxul.com^
 ||x94pjnejo.com^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||xahycw.com^
 ||xajlxv.icu^
 ||xav*.icu/base/js/other.js
 ||xayjbz.com/static/images/apc.
 ||xazbts.com^
+||xb5lywbfg.com^
 ||xbam7box6.com^
 ||xbiqu5.com/12345678.
 ||xbiqu5.com/12345678.js
@@ -25449,6 +25456,7 @@ zzzyk.com###Tinfo
 ||xkbinj.xyz^
 ||xkblzuz.com^
 ||xkcxh.com^
+||xkfrhal.com^
 ||xkmwxwy.cn^
 ||xkp30u4pxh.com^
 ||xkqit.com^
